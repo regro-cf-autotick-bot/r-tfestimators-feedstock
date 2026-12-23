@@ -3,7 +3,7 @@
 
 package:
   name: r-tfestimators
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5bbe6e4dd05a32a6be033767d0e649ce2bf2092a8637a1fb66db2508d1a77ec8
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
